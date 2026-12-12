@@ -8,7 +8,7 @@
 | GitHub release updates | Active | [Spec package](2026-10-24-github-release-updates/README.md) |
 | Git and agent worktrees | Active | [Spec package](2026-10-27-git-worktrees/README.md) |
 | GitHub prerelease preparation | Accepted; candidate acceptance tracked separately | [Spec package](2026-11-02-github-prereleases/README.md) |
-| External change refresh | Proposed | [Spec package](2026-11-11-external-change-refresh/README.md) |
+| External change refresh | Active, [delivery pending](https://github.com/bcinarli/pane-peek/issues/219) | [Spec package](2026-11-11-external-change-refresh/README.md) |
 | Highlighting coverage | Proposed | [Spec package](2026-11-11-highlighting-coverage/README.md) |
 | Test and CI reliability | Completed | [Maintenance package](2026-11-11-test-ci-reliability/README.md) |
 
